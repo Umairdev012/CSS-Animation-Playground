@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Animation Playground</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>🎞 CSS Animation Playground</h1>
+        <p>Preview and test CSS animations instantly</p>
+    </header>
+
+    <div class="card">
+
+        <div class="controls">
+
+            <button class="anim-btn active" data-anim="fade">Fade</button>
+            <button class="anim-btn" data-anim="bounce">Bounce</button>
+            <button class="anim-btn" data-anim="rotate">Rotate</button>
+            <button class="anim-btn" data-anim="slide">Slide</button>
+
+        </div>
+
+        <div class="preview-area">
+
+            <div id="box" class="box"></div>
+
+        </div>
+
+        <textarea id="code" readonly></textarea>
+
+        <button id="copyBtn">Copy CSS</button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

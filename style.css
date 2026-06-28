@@ -1,0 +1,180 @@
+/* =========================
+   Base Setup
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#e0f2fe,#f5f3ff,#ecfccb);
+    display:flex;
+    justify-content:center;
+    padding:30px;
+}
+
+/* =========================
+   Container
+========================= */
+
+.container{
+    width:100%;
+    max-width:800px;
+}
+
+/* =========================
+   Header
+========================= */
+
+header{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+header h1{
+    font-size:2.2rem;
+    color:#4f46e5;
+}
+
+header p{
+    color:#6b7280;
+}
+
+/* =========================
+   Card
+========================= */
+
+.card{
+    background:#fff;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.1);
+}
+
+/* =========================
+   Controls
+========================= */
+
+.controls{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-bottom:20px;
+}
+
+.anim-btn{
+    flex:1;
+    padding:10px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    font-weight:600;
+    background:#eef2ff;
+    color:#4f46e5;
+    transition:0.3s;
+}
+
+.anim-btn.active{
+    background:#4f46e5;
+    color:#fff;
+}
+
+.anim-btn:hover{
+    transform:translateY(-2px);
+}
+
+/* =========================
+   Preview Box
+========================= */
+
+.preview-area{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:220px;
+    margin-bottom:20px;
+    background:#f8fafc;
+    border-radius:16px;
+}
+
+.box{
+    width:60px;
+    height:60px;
+    background:#4f46e5;
+    border-radius:12px;
+}
+
+/* =========================
+   Animations
+========================= */
+
+.fade{
+    animation:fade 1s infinite alternate;
+}
+
+@keyframes fade{
+    from{opacity:0.3;}
+    to{opacity:1;}
+}
+
+.bounce{
+    animation:bounce 1s infinite;
+}
+
+@keyframes bounce{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-30px);}
+}
+
+.rotate{
+    animation:rotate 1s linear infinite;
+}
+
+@keyframes rotate{
+    from{transform:rotate(0deg);}
+    to{transform:rotate(360deg);}
+}
+
+.slide{
+    animation:slide 1s infinite alternate;
+}
+
+@keyframes slide{
+    from{transform:translateX(-50px);}
+    to{transform:translateX(50px);}
+}
+
+/* =========================
+   Code Box
+========================= */
+
+textarea{
+    width:100%;
+    height:120px;
+    margin-bottom:10px;
+    border-radius:12px;
+    border:2px solid #e5e7eb;
+    padding:10px;
+    font-size:13px;
+    resize:none;
+    outline:none;
+}
+
+/* =========================
+   Button
+========================= */
+
+#copyBtn{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    font-weight:600;
+    background:linear-gradient(135deg,#6366f1,#4f46e5);
+    color:#fff;
+}
